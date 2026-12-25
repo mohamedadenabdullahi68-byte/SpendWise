@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise - Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SpendWise</h1>
+    <p>Smart Money Management Starts Here</p>
+</header>
+
+<main>
+    <section class="dashboard">
+        <h2>My Budget Dashboard</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Budget</h3>
+                <p id="budget">KSh 10,000</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="totalExpenses">KSh 0</p>
+            </div>
+
+            <div class="card">
+                <h3>Balance</h3>
+                <p id="balance">KSh 10,000</p>
+            </div>
+        </div>
+
+        <p id="feedback">Welcome! Start managing your budget.</p>
+    </section>
+
+    <section>
+        <h2>Add New Expense</h2>
+
+        <form id="expenseForm">
+            <input type="text" id="expenseName"
+                placeholder="Expense name" required>
+
+            <input type="number" id="expenseAmount"
+                placeholder="Amount in KSh" min="0.01"
+                step="0.01" required>
+
+            <select id="expenseCategory" required>
+                <option value="">Choose Category</option>
+                <option>Food</option>
+                <option>Transport</option>
+                <option>Rent</option>
+                <option>Entertainment</option>
+                <option>Other</option>
+            </select>
+
+            <button type="submit">Add Expense</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>My Expenses</h2>
+        <ul id="expenseList"></ul>
+        <button id="clearExpenses" class="clear">
+            Clear All Expenses
+        </button>
+    </section>
+</main>
+
+<footer>
+    <p>SpendWise © 2026 | Budget Smarter, Live Better</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
